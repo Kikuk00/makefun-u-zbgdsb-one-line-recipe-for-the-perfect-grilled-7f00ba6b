@@ -1,9 +1,23 @@
-# One-Line Recipe for the Perfect Grilled Cheese Sandwich
+![entry badge](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b.svg)
+![rank badge](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/Kikuk00/makefun-u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/rank.svg)
+![reward badge](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/Kikuk00/makefun-u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/reward.svg)
 
-Pile 60g grated sharp cheddar + 30g mozzarella to the edges of two 15mm sourdough slices, spread 10g mayo outside each, cook covered on low (150°C) 4 min/side, press 30s, rest 1 min, cut diagonally.
+# Covered, Low, and Pressed at the End
 
-[![make.fun · u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
-[![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/Kikuk00/makefun-u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
-[![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/Kikuk00/makefun-u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
+This entry squeezes a complete grilled cheese method into one
+sentence under the 200-character cap. Sourdough gives structure,
+sharp cheddar brings bite, and mozzarella supplies the stretch.
+Mayonnaise on the outer faces browns evenly without scorching,
+while a lid traps warmth so the centre melts before the crust
+darkens. A short press after cooking welds the layers together,
+and a brief rest keeps the filling from spilling at the cut.
 
-Run `python3 main.py`; it writes the one line to `/output/entry.txt`.
+Run it with Python 3:
+
+```sh
+python3 main.py
+```
+
+The program checks the sentence length, writes it to
+`/output/entry.txt`, and prints the same line to stdout. It uses
+only the standard library and needs no network or input files.
